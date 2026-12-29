@@ -34,6 +34,11 @@ export default {
   ...handler,
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    // www.lagitren.id -> lagitren.id (301) agar Google memilih satu URL kanonis.
+    if (url.hostname === "www.lagitren.id") {
+      url.hostname = "lagitren.id";
+      return Response.redirect(url.toString(), 301);
+    }
     if (!cacheable(request, url)) return handler.fetch(request, env, ctx);
 
     const cache = caches.default;
