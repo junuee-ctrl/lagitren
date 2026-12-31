@@ -1,0 +1,102 @@
+{
+  "slug": "gempa-trenggalek-ramai-di-google-dan-x-m6-4-tak-berpotensi-tsunami-data-kerusakan-dan-langkah-setelah-gempa",
+  "title": "Gempa Trenggalek Ramai di Google dan X: M6,4 Setelah Diperbarui, Tak Berpotensi Tsunami, Data Kerusakan Sementara, dan Langkah Setelah Gempa",
+  "category": "panduan",
+  "published_at": "2026-12-31 12:00:00",
+  "lead": "Gempa yang terjadi Kamis pagi, 31 Desember 2026, pukul 09.16 WIB di laut selatan Jawa Timur langsung menguasai papan Lagi Tren. Pada papan Google pukul 10.04 WIB, delapan dari sepuluh kata kunci teratas berkaitan dengan gempa, dengan \"gempa bumi terkini\" tertinggi di 2000+ pencarian. Di papan X pukul 10.03 WIB, \"Gempa\" (16K) dan \"Kerasa\" (13K) ada di posisi ke-2 dan ke-1, disusul \"Trenggalek\" di posisi ke-3. Menurut laporan media yang mengutip BMKG, magnitudo awal M6,8 kemudian diperbarui menjadi M6,4 dengan kedalaman 71 km, dan gempa ini tidak berpotensi tsunami. Artikel ini merangkum parameter resmi, wilayah yang merasakan guncangan, data kerusakan sementara dari BPBD, serta langkah yang dianjurkan BNPB setelah gempa.",
+  "dataCard": {
+    "Waktu gempa": "Kamis, 31 Desember 2026, 09.16 WIB",
+    "Magnitudo": "M6,4 (diperbarui dari M6,8)",
+    "Kedalaman": "71 km (awal 10 km)",
+    "Episenter": "Laut, ±183 km tenggara Trenggalek",
+    "Potensi tsunami": "Tidak berpotensi (BMKG)",
+    "Kerusakan Jatim (sementara)": "13 rumah, 6 fasum; korban jiwa nihil",
+    "Posisi di papan": "Google: 8 dari 10 teratas; X: \"Gempa\" #2, \"Trenggalek\" #3",
+    "Data per": "papan Google 10.04 WIB, X 10.03 WIB, 31 Desember 2026"
+  },
+  "sections": [
+    {
+      "heading": "Apa yang terlihat di papan Lagi Tren pagi ini",
+      "paragraphs": [
+        "Papan Google Lagi Tren yang diperbarui pukul 10.04 WIB hampir seluruhnya berisi pencarian soal gempa. Urutannya: \"gempa cilacap\" di posisi ke-3 (200+), \"bmkg semarang\" ke-4 (200+), \"gempa bumi terkini\" ke-5 (2000+), \"gempa saat ini\" ke-6 (1000+), \"gempa pagi ini\" ke-7 (1000+), \"earthquake bali\" ke-8 (1000+), \"earthquake\" ke-9 (500+), dan \"bmkg bali\" ke-10 (500+). Angka Google Trends adalah perkiraan volume, bukan jumlah pasti. Posisi pertama masih ditempati \"kata kata syukur akhir tahun\".",
+        "Sebaran kata kuncinya menarik. Orang mencari BMKG Semarang dan BMKG Bali, juga memakai kata bahasa Inggris \"earthquake bali\", yang menunjukkan guncangan dirasakan jauh dari pusat gempa, termasuk oleh wisatawan di Bali. Soal \"gempa cilacap\", kami tidak menemukan laporan gempa yang berpusat di Cilacap pada pagi ini; kemungkinan warga di Jawa Tengah bagian selatan ikut merasakan guncangan dan mencarinya dengan nama daerah sendiri. Ini dugaan, bukan kepastian.",
+        "Di papan X pukul 10.03 WIB, \"Kerasa\" (13K) ada di posisi pertama, \"Gempa\" (16K) di posisi ke-2, \"Trenggalek\" ke-3, dan \"Kenceng\" (12K) ke-6. \"Malang\" dan \"Jogja\" juga masuk di posisi ke-8 dan ke-9. Kata-kata itu menggambarkan reaksi spontan warganet yang saling memastikan apakah guncangan juga dirasakan di daerah lain. Perlu dicatat, posisi 1–2 papan X kadang berupa slot berbayar (Trend Takeover), tetapi pada pagi ini isinya jelas berkaitan dengan gempa."
+      ]
+    },
+    {
+      "heading": "Parameter gempa: kenapa ada angka M6,8 dan M6,4",
+      "paragraphs": [
+        "Banyak pembaca bingung karena media menulis angka berbeda. Menurut Kontan (31 Desember 2026, 10.23 WIB) yang mengutip akun X @infoBMKG, gempa terjadi pukul 09.16.57 WIB dengan magnitudo 6,8, kedalaman 10 km, di koordinat 9,69 LS dan 111,77 BT, sekitar 178 km tenggara Trenggalek. Angka ini adalah parameter awal yang dirilis cepat oleh BMKG beberapa menit setelah gempa.",
+        "Menurut CNN Indonesia (31 Desember 2026, 10.17 WIB), Direktur Gempabumi dan Tsunami BMKG Wijayanto menjelaskan bahwa hasil analisis lanjutan memperbarui parameter menjadi M6,4 pada kedalaman 71 km, dengan episenter di laut pada 9,74 LS dan 111,73 BT, atau 183 km tenggara Trenggalek. Harian Jogja (31 Desember 2026, 10.32 WIB) juga menulis M6,4 \"dari sebelumnya M6,8\". Pembaruan seperti ini lazim: parameter awal dihitung otomatis dari data terbatas, lalu disempurnakan setelah data dari lebih banyak sensor masuk. Untuk rujukan, pakai angka yang sudah diperbarui.",
+        "Menurut CNN Indonesia (31 Desember 2026), BMKG mengategorikan gempa ini sebagai gempa menengah akibat deformasi batuan di dalam lempeng (intraslab), dengan mekanisme sesar naik (thrust fault). Hasil pemodelan BMKG menunjukkan gempa ini tidak berpotensi tsunami, dan hingga pukul 09.35 WIB pemantauan BMKG belum menunjukkan adanya gempa susulan."
+      ]
+    },
+    {
+      "heading": "Wilayah yang merasakan guncangan",
+      "paragraphs": [
+        "Menurut CNN Indonesia (31 Desember 2026) yang mengutip BMKG, guncangan berskala IV MMI dirasakan di Trenggalek, Tulungagung, Malang, Madiun, Jember, Pacitan, dan Nganjuk. Skala III MMI dirasakan antara lain di Banyuwangi, Denpasar, Kuta, Badung, Gianyar, Karangasem, Waingapu, Bantul, Sleman, Mataram, Lombok Barat, Wonogiri, Blora, Batang, Temanggung, dan Purbalingga. Skala II MMI tercatat di Pasuruan, Lombok Timur, Lombok Tengah, Lombok Utara, Sumbawa, dan Sumbawa Barat.",
+        "Untuk Jawa Timur, JawaPos (31 Desember 2026, 11.29 WIB) mengutip BPBD Jawa Timur bahwa guncangan terasa di 31 kabupaten/kota dengan intensitas I sampai IV MMI. Daftar inilah yang menjelaskan mengapa kata kunci seperti \"Malang\", \"Jogja\", \"bmkg bali\", dan \"earthquake bali\" ikut naik pada pagi yang sama."
+      ]
+    },
+    {
+      "heading": "Data kerusakan sementara dari BPBD",
+      "paragraphs": [
+        "Menurut JawaPos (31 Desember 2026), Kepala Pelaksana BPBD Jawa Timur Gatot Soebroto menyatakan korban jiwa nihil dan sementara tercatat 13 rumah warga rusak ringan hingga sedang serta 6 fasilitas umum terdampak di lima kabupaten. Rinciannya: Ponorogo 8 rumah rusak ringan serta Balai Desa Temon dan Balai Desa Tumpakpelem di Kecamatan Sawoo; Tulungagung 2 rumah rusak ringan, 1 rusak sedang, dan SMPN 2 Besuki; Lumajang 1 rumah rusak ringan dan sebuah masjid di Kecamatan Senduro; Trenggalek berupa Balai Desa Cakul (Dongko) dan Balai Desa Gading (Tugu); serta Blitar 1 rumah rusak ringan.",
+        "Di DI Yogyakarta, menurut Harian Jogja (31 Desember 2026) yang mengutip laporan situasi Pusdalops BPBD DIY hingga pukul 10.00 WIB, plafon Kantor Kapanewon Tepus di Gunungkidul ambrol, lampu di bagian atas sebuah pusat perbelanjaan di Sleman rontok, dan ada informasi dari media sosial soal genting rumah melorot di Imogiri, Bantul. Untuk Kota Yogyakarta dan Kulon Progo belum ada informasi kerusakan maupun korban.",
+        "Semua angka ini bersifat sementara. Pendataan di lapangan masih berjalan, sehingga jumlah rumah dan fasilitas yang rusak bisa bertambah dalam laporan berikutnya. Pantau pembaruan dari BPBD setempat dan BMKG, bukan dari pesan berantai."
+      ]
+    },
+    {
+      "heading": "Langkah yang dianjurkan setelah gempa",
+      "paragraphs": [
+        "Pusdalops BPBD DIY, menurut Harian Jogja (31 Desember 2026), meminta masyarakat tetap tenang tetapi waspada terhadap kemungkinan gempa susulan, serta mengikuti informasi dari kanal resmi yang terverifikasi. Panduan umum BNPB di laman resminya menekankan hal serupa: gempa susulan bisa terjadi dalam jam pertama hingga beberapa hari, minggu, atau bulan setelahnya, dan bisa memperparah kerusakan bangunan yang sudah melemah.",
+        "Menurut panduan BNPB tersebut, langkah setelah gempa antara lain: dengarkan informasi resmi lewat radio atau televisi; buka laci dan lemari dengan hati-hati karena barang bisa jatuh; jauhi bangunan yang rusak dan baru kembali setelah pihak berwenang menyatakan aman; bantu korban luka tanpa memindahkan yang terluka serius; periksa kebocoran gas, dan bila tercium bau gas segera buka jendela lalu keluar bangunan; matikan listrik bila ada kabel rusak atau bau panas; serta periksa saluran air dan pembuangan sebelum dipakai.",
+        "Bila gempa susulan terjadi saat Anda di dalam ruangan, BNPB menganjurkan merunduk, berlindung di bawah meja atau perabot yang kuat, menjauhi kaca dan jendela, serta tidak memakai lift. Di luar ruangan, tetap di luar dan jauhi gedung, lampu jalan, dan kabel. Di kendaraan, menepi dan tetap di dalam, hindari berhenti di bawah jembatan, pohon, atau bangunan."
+      ]
+    },
+    {
+      "heading": "Cara menyaring informasi gempa di media sosial",
+      "paragraphs": [
+        "Lonjakan kata kunci seperti \"gempa saat ini\" dan \"gempa pagi ini\" menunjukkan banyak orang mencari kepastian dalam hitungan menit. Pada saat seperti ini, kabar keliru mudah menyebar, misalnya angka magnitudo lama yang terus dibagikan atau klaim gempa besar susulan pada jam tertentu. Sesuai imbauan BPBD DIY di atas, rujukan yang dipakai sebaiknya kanal resmi yang terverifikasi, yaitu situs dan akun media sosial BMKG serta BPBD daerah. BNPB sendiri dalam panduannya menyebut gempa tidak dapat diprediksi kapan terjadinya.",
+        "Bila menemukan dua angka berbeda, cek jam rilisnya: angka yang lebih baru dari BMKG biasanya merupakan hasil pembaruan. Untuk kabar kerusakan, utamakan laporan BPBD yang menyebut lokasi dan jumlah, dan pahami bahwa data awal bisa berubah."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNN Indonesia — BMKG Ungkap Pemicu Gempa M6,4 Trenggalek Jelang Tutup Tahun 2026 (31 Desember 2026)",
+      "url": "https://www.cnnindonesia.com/teknologi/20261231101509-199-1444742/bmkg-ungkap-pemicu-gempa-m64-trenggalek-jelang-tutup-tahun-2026"
+    },
+    {
+      "title": "Kontan — Gempa Bumi M 6,8 Guncang Jatim, Getaran Terasa Hingga Yogyakarta dan NTB (31 Desember 2026)",
+      "url": "https://nasional.kontan.co.id/news/gempa-bumi-m-68-guncang-jatim-getaran-terasa-hingga-yogyakarta-dan-ntb"
+    },
+    {
+      "title": "JawaPos — Efek Gempa Trenggalek, 13 Rumah dan 6 Fasum di 5 Daerah di Jatim Rusak (31 Desember 2026)",
+      "url": "https://www.jawapos.com/berita-daerah/2612310239/efek-gempa-trenggalek-13-rumah-dan-6-fasum-di-5-daerah-di-jatim-rusak?page=all"
+    },
+    {
+      "title": "Harian Jogja — Dampak Gempa M6,4 Trenggalek, Ini Daftar Kerusakan Bangunan di DIY (31 Desember 2026)",
+      "url": "https://jogjapolitan.harianjogja.com/r-1284409/dampak-gempa-m64-trenggalek-ini-daftar-kerusakan-bangunan-di-diy"
+    },
+    {
+      "title": "BNPB — Gempa (panduan sebelum, saat, dan setelah gempa)",
+      "url": "https://bnpb.go.id/berita/gempa"
+    },
+    {
+      "title": "Lagi Tren — Papan Google (31 Desember 2026, 10.04 WIB)",
+      "url": "https://lagitren.id/google"
+    },
+    {
+      "title": "Lagi Tren — Papan X (31 Desember 2026, 10.03 WIB)",
+      "url": "https://lagitren.id/twitter"
+    }
+  ],
+  "related": [
+    "/artikel/cara-cek-peringatan-dini-cuaca-banjir-bmkg",
+    "/artikel/papan-tren-3-november-kpk-djarum-gempa-padangsidimpuan-dan-tagar-budiman",
+    "/artikel/papan-tren-29-desember-gunung-fuji-puncaki-google-isra-miraj-5-januari-2027-dicari-harga-bbm-belum-berubah",
+    "/google",
+    "/twitter"
+  ]
+}
